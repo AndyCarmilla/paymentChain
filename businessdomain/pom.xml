@@ -9,4 +9,7 @@
     <groupId>com.paymentchain</groupId>
     <artifactId>businessdomain</artifactId>
     <packaging>pom</packaging>
+    <modules>
+        <module>customer</module>
+    </modules>
 </project>
